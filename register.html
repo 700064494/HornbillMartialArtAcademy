@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Register | Hornbill Martial Arts Academy</title>
+        <link rel="stylesheet" href="styles.css">
+        <link rel="icon" type="image/png" href="images/logoImage.png">
+        <script src="js/Main.js" defer></script>
+        <script src="js/Membership.js" defer></script>
+    </head>
+    <body>
+        <a class="skip-link" href="#main">Skip to main content</a>
+        <header>
+            <div class="logo">
+                <img src="images/logoImage.png" alt="" width="40" height="40">
+                <span>Hornbill Martial Arts Academy</span>
+            </div>
+            <button id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+            <nav id="main-nav" aria-label="Main menu">
+                <ul class="navbar">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a class="active" href="register.html">Register</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main id="main">
+            <h1>Student Registration</h1>
+            <p class="lead">Fields marked with * are required.</p>
+
+            <div id="form-message" aria-live="polite"></div>
+
+            <form id="register-form" action="#" method="post" novalidate>
+
+                <fieldset>
+                    <legend>Personal Information</legend><br>
+
+                    <div class="field">
+                        <label for="fullname">Full Name *</label><br>
+                        <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+                    </div>
+                    <br>
+
+                    <div class="field">
+                        <label for="date">Date of Birth *</label><br>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+                    <br>
+
+                    <div class="field">
+                        <label for="gender">Gender *</label><br>
+                        <label for="male" class="choice">Male</label>
+                        <input type="radio" id="male" name="gender" value="Male" required>
+                        <label for="female" class="choice">Female</label>
+                        <input type="radio" id="female" name="gender" value="Female">
+                    </div>
+                    <br>
+
+                    <div class="field">
+                        <label for="email">Email Address*</label><br>
+                        <input type="email" id="email" name="email" placeholder="name@example.com" required>
+                    </div>
+                    <br>
+
+                    <div class="field">
+                        <label for="phone">Phone Number *</label><br>
+                        <input type="tel" id="phone" name="phone" placeholder="012-345 6789" pattern="[0-9\- ]{9,14}" required>
+                    </div>
+                    <br>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Membership Information</legend><br>
+
+                    <div class="field">
+                        <label for="programme">Select Programme *</label><br>
+                        <select id="programme" name="programme" required>
+                            <option value=""> Choose a programme</option>
+                                <option value="muaythai">Muay Thai</option>
+                                <option value="openmat">Open Mat</option>
+                                <option value="jiu-jitsu">Jiu-jitsu</option>
+                                <option value="kidsjiu-jitsu">Kids jiu-jitsu</option>
+                                <option value="karate">Karate</option>
+                                <option value="kidskarate">Kids karate</option>
+                                <option value="judo">Judo</option>
+                                <option value="kidsjudo">Kids judo</option>
+                                <option value="privatetuition">Private tuition</option>
+                        </select>
+                    </div>
+                    <br>
+
+                    <div class="field">
+                        <label for="membership">Select Membership *</label><br>
+                        <select id="membership" name="membership" required>
+                            <option value="">Choose membership</option>
+                                <option value="basic">Basic</option>
+                                <option value="intermediate">Intermediate</option>
+                                <option value="advanced">Advanced</option>
+                                <option value="elite">Elite</option>
+                                <option value="private">Private martial arts tuition</option>
+                                <option value="junior">Junior membership</option>
+                        </select>
+                    </div>
+                    <br>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Account Information</legend><br>
+
+                    <div class="field">
+                        <label for="password">Password * (at least 8 characters)</label><br>
+                        <input type="password" id="password" name="password" minlength="8" required>
+                    </div>
+                    <br>
+
+                    <div class="field">
+                        <label for="confirm">Confirm password *</label><br>
+                        <input type="password" id="confirm" name="confirm" required>
+                    </div>
+                    <br>
+                </fieldset>
+
+                <div class="buttons"><br>
+                    <button type="submit">Register</button>
+                    <button type="reset">Clear form</button>
+                    <button type="button" id="help">Need help?</button>
+                </div>
+            </form>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Hornbill Martial Arts Academy &trade; All Rights Reserved &middot; Miri, Sarawak</p>
+        </footer>
+
+    </body>
+</html>
