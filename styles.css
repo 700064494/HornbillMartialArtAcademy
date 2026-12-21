@@ -5,6 +5,10 @@
 @font-face {
     font-family: bodySansFont;
     src: url(NunitoSans-VariableFont_YTLC,opsz,wdth,wght.ttf);
+    font-family: h1font;
+    src: url();
+    font-family: h2h3font;
+    src: url();
 } 
 
 body { font-family: bodySansFont; margin: 0;}
