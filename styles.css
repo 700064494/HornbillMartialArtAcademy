@@ -6,13 +6,13 @@
     font-family: bodySansFont;
     src: url(NunitoSans-VariableFont_YTLC,opsz,wdth,wght.ttf);
     font-family: h1font;
-    src: url();
+    src: url(Inter_Extra_Bold_800.otf);
     font-family: h2h3font;
-    src: url();
+    src: url(Lato-Medium.ttf);
 } 
 
 body { font-family: bodySansFont; margin: 0;}
-.nav-links { font-family:Arial, Helvetica, sans-serif;}
+.nav-links { font-family:h2h3font;}
 
 
 /* top horizontal links header*/
