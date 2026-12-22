@@ -19,7 +19,7 @@ body { font-family: bodySansFont; margin: 0;}
 .navbar{
     margin: auto; width: 100%;
 
-    border: 1px solid #FFD700; border-radius: 10px;
+    border: 1px solid #FFD700; border-radius: 0;;
     background-color: #FFD700
 }
-.nav-links { text-align: right;}
+.nav-links { text-align: right; display: flex; flex-direction: row; gap: 16px;}
