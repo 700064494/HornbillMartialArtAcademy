@@ -14,6 +14,8 @@
     font-family: h2h3font;
     src: url(css/Lato-Medium.ttf);
 }
+
+body { font-family: bodySansFont;}     /*apply Nunito Sans to body text */
         
 .nav-links { font-family:h2h3font;}
 /*what if i started killing people what then. why dont the custom fonts load. </3 */
@@ -75,4 +77,28 @@ a:visited {
 }
 .btn-join:hover {
     box-shadow:0 8px 16px 0 #f91b0b;
+}
+
+#prev {
+    background-color: #FFD700;
+    color: #000;
+    padding: 10px 24px;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+#next {
+    background-color: #FFD700;
+    color: #000;
+    padding: 10px 24px;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+#prev:hover, #next:hover {
+    background: #ff7e28;
+}
+
+.more-wrap {
+    margin-top: 20px;
 }

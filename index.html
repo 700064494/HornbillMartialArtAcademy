@@ -6,6 +6,8 @@
     <title>Hornbill Martial Arts Academy | Train hard. Build Confidence. Stay strong.</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="icon" type="image/jpeg" href="images/logoImage.png">
+    <script src="js/Home.js" defer></script>
+
 </head>
 <body>
 
@@ -40,25 +42,17 @@
         </section>
 
        <!-- Our Programmes -->
-        <section class="programmes">
+        <section id="slider" aria-label="Our Programmes">
             <h2>Our Programmes</h2>
-            <div class="programme-grid">
-                <div class="programme-card">
-                    <img src="images/judo.jpeg" alt="Judo class">
-                    <p>Judo</p>
-                </div>
-                <div class="programme-card">
-                    <img src="images/karate.jpeg" alt="Karate class">
-                    <p>Karate</p>
-                </div>
-                <div class="programme-card">
-                    <img src="images/muaythai.jpeg" alt="Muay Thai class">
-                    <p>Muay Thai</p>
-                </div>
+            <div class="slider-box">
+                <img id="slide-img" src="images/judo.jpeg" alt="Judo" width="580" height="350">
+                <p id="slide-caption">Judo</p>
+                <button id="prev" type="button">&lsaquo; Prev</button>
+                <button id="next" type="button">Next &rsaquo;</button>
+            </div>
                 <div class="more-wrap">
                     <a href="programmes.html" class="btn-join">More</a>
                 </div>
-            </div>
         </section>
 
         <!-- Why Choose Us -->
@@ -90,7 +84,7 @@
         </div>
         <div class="footer-col">
             <h3>Location</h3>
-            <p>Times Square,<br>96000 Miri,<br>Sarawak</p>
+            <p>Times Square,<br>98000 Miri,<br>Sarawak</p>
         </div>
     </footer>
 
