@@ -4,15 +4,27 @@
 /* -- vv importing the font for <body> vv -- */
 @font-face {
     font-family: bodySansFont;
-    src: url(NunitoSans-VariableFont_YTLC,opsz,wdth,wght.ttf);
+    src: url(css/NunitoSans-VariableFont_YTLC,opsz,wdth,wght.ttf);
+}
+@font-face{
     font-family: h1font;
-    src: url(Inter_Extra_Bold_800.otf);
+    src: url(css/Inter_Extra_Bold_800.otf);
+}
+@font-face{
     font-family: h2h3font;
-    src: url(Lato-Medium.ttf);
-} 
-
-body { font-family: bodySansFont; margin: 0;}
+    src: url(css/Lato-Medium.ttf);
+}
+        
 .nav-links { font-family:h2h3font;}
+/*what if i started killing people what then. why dont the custom fonts load. </3 */
+/*------------------------------------------------*/
+
+.logo {
+    display: inline-flex;
+    align-items: center; gap: 8px;
+    font-family: h1font;
+    max-width: 100%; height: auto;
+}
 
 
 /* top horizontal links header*/
@@ -22,4 +34,45 @@ body { font-family: bodySansFont; margin: 0;}
     border: 1px solid #FFD700; border-radius: 0;;
     background-color: #FFD700
 }
-.nav-links { text-align: right; display: flex; flex-direction: row; gap: 16px;}
+
+.nav-links { text-align: right; display: flex; flex-direction: row; gap: 20px; justify-content: flex-end;
+            list-style: none; padding: 0px 0px 10px 0px; margin: 0;
+            
+}          /*list-style: none; removes the bullet points*/
+.nav-links li::before {     /*okay so doing list-style didnt work so we use li::before */
+  content: none;
+  background: none;
+}
+
+a:link,
+a:visited {
+  color: #000;              /* Set both to your preferred color */
+  text-decoration: none;
+}
+
+.active {               /*what do you want me to do with this dawg */
+    color: orange;
+}
+/*------ ^^^ TOP PANEL NAV LINKS ^^^------ */
+/*------ vvv HERO SECTION vvv ------ */
+
+.hero {
+    font-family: h1font; text-align: center;
+}
+
+.tagline {
+    font-family: h2h3font; text-align: center;
+}
+
+.banner{
+    max-width: 100%; height: auto;
+}
+
+.btn-join {
+    background-color: #ff7e28;
+    padding: 10px 24px;
+    border-radius: 12px;
+}
+.btn-join:hover {
+    box-shadow:0 8px 16px 0 #f91b0b;
+}
