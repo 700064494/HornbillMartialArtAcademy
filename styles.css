@@ -670,10 +670,10 @@ main#main {
 }
 
 #register-form {
-    background-color: white;
+    background-color: #000000;
     padding: 25px;
     border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    box-shadow: 0 4px 12px #fd0000;
     width: 90%;
     max-width: 650px;
     margin-left: auto;
@@ -732,4 +732,5 @@ label {
 .more-wrap {
     margin-top: 20px;
 }
+
 
