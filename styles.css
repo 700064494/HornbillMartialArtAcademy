@@ -19,9 +19,6 @@ body {
     font-family: bodySansFont;     /*apply Nunito Sans to body text */
     margin: 0;
 }
-        
-.nav-links { font-family:h2h3font;}
-/*------------------------------------------------*/
 
 .logo {
     display: inline-flex;
@@ -31,7 +28,7 @@ body {
 }
 
 
-/* top horizontal links header*/
+/* Header and Navigation */
 header {
     background-color: #FFD700;
     padding: 15px 30px;
@@ -41,17 +38,18 @@ header {
     justify-content: space-between;
 }
 
-.nav-links { 
+.nav-links {
+    font-family: h2h3font; 
     text-align: right; 
     display: flex; 
     flex-direction: row; 
     gap: 20px; 
-    justify-content: flex-end;
-    list-style: none;  
-    margin: 0;
-            
+    justify-content: flex-end; 
+    list-style: none; 
+    padding: 0; 
+    margin: 0;    
 }          /*list-style: none; removes the bullet points*/
-.nav-links li::before {     /*okay so doing list-style didnt work so we use li::before */
+.nav-links li::before {     /* remove custom list markers */
   content: none;
   background: none;
 }
@@ -62,12 +60,58 @@ a:visited {
   text-decoration: none;
 }
 
-.active {
+.active {               /* active navigation link */
     color: #ff7e28;
 }
-/*------ ^^^ TOP PANEL NAV LINKS ^^^------ */
-/*------ vvv HERO SECTION vvv ------ */
 
+/* SHARED BUTTON STYLES */
+.btn-join {
+    display: block;
+    width: fit-content;
+    background-color: #ff7e28;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 40px;
+    padding: 10px 24px;
+    border-radius: 12px;
+}
+
+.btn-join:hover {
+    box-shadow:0 8px 16px 0 #f91b0b;
+}
+
+.buttons button,
+.help-link {
+    display: block;
+    text-align: center;
+    background: #FFD700;
+    color: #000;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.buttons button:hover {
+    box-shadow: 0 8px 16px 0 #f91b0b;
+}
+
+
+/*------ ^^^ NAVIGATION LINKS ^^^------ */
+/*------ vvv HERO SECTION AND BANNER vvv ------ */
+
+/* HOME & ABOUT US - HERO SECTION */
 .hero {
     font-family: h1font;
     text-align: center;
@@ -78,6 +122,7 @@ a:visited {
     font-family: h2h3font; text-align: center;
 }
 
+/*############ ^^^ HOME PAGE (index.html) ^^^ ###############*/
 #slider {
     text-align:center;
 }
@@ -94,32 +139,229 @@ a:visited {
     height: auto;
 }
 
-.btn-join {
-    background-color: #ff7e28;
-    padding: 10px 24px;
-    border-radius: 12px;
-    transition: color 0.3s ease;
+/* WHY CHOOSE US SECTION */
+.why-us {
+    text-align: center;
 }
-.btn-join:hover {color: #f91505;}
 
-/*-------------VVV HERO BANNER SECTION VVV-------------- */
-/* WITH THE SLIDER PHOTOS TOO */
-.buttons button {
+.benefits-list {
+    text-align: left;
+    list-style: none;
+    width: 220px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+/*############ vvv ABOUT US (AboutUs.html) vvv ###############*/
+.description {     /* introduction */
+    text-align: center;
+    max-width: 800px;
+    margin: auto;
+    margin-bottom: 20px;
+}
+
+.about-section {     /* instructor section */
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+    text-align: center;
+}
+
+/* INSTRUCTOR TABLE */
+.instructor-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: auto;
+    border: 1px solid #D6D6D6;
+}
+
+th {
+    background-color: #FFD700;
+}
+
+th,
+td {
+    border: 1px solid #D6D6D6;
+    padding: 12px;
+    text-align: left;
+    vertical-align: top;
+}
+
+/*############ vvv PROGRAMMES (programmes.html) vvv ###############*/
+.page-hero {
+    text-align: center;
+    max-width: 900px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+.programme-detail {
+    display: block;
+    width: 80%;
+    max-width: 1000px;
+    height: auto;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.programme-detail img {
+    display: block;
+    width: 70%;
+    max-width: 600px;
+    height: auto;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.alt {
+    background-color: #A9A9A9;
+}
+
+.btn-wide {
     background: #FFD700;
-    color: #000;
-    padding: 10px 20px;
+    color: #000000;
+    padding: 12px 30px;
+    border-radius: 8px;
+    display: inline-block;
+    text-align: center;
+}
+
+/*############ vvv MEMBERSHIP & SCHEDULE (Membership&Schedule.html) vvv ###############*/
+.membership-section {
+    max-width: 1000px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+.membership-list {
+    width: 100%;
+}
+
+.membership-row {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.membership-row img {
+    width: 180px;
+    height: 130px;
+    object-fit: cover;
+}
+
+.membership-info {
+    flex: 1;
+    text-align: left;
+}
+
+.sp-choice {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 30px;
+    text-align: center;
+    color: #000000;
+}
+
+.btn-sp {
+    background-color: #FFD700;
+    color: #000000;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn-sp:hover {
+    background-color: #ff7e28;
+}
+
+.btn-back {
+    background-color: #FFD700;
+    color: #000000;
+    padding: 10px 24px;
+    margin-top: 20px;
     border: none;
     border-radius: 8px;
     cursor: pointer;
     font-size: 15px;
 }
 
-.buttons {
-    margin-bottom: 30px;
+.btn-back:hover {
+    background-color: #ff7e28;
 }
 
-.buttons button:hover {
-    box-shadow: 0 8px 16px 0 #f91b0b;
+.table-scroll {
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: visible;
+}
+
+#spTimetable,
+#spMemberships { 
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+/*############ vvv CONTACT US (ContactUs.html) vvv ###############*/
+.contact-info {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+}
+
+.contact-item {
+    height: 130px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border: 1px solid #ff7e28;
+    background-color: #FFF8E7;
+    padding: 20px;
+    margin: 5px 0;
+    line-height: 1.4;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.10);
+}
+
+.contact-item a[href^="tel:"] {
+    white-space: nowrap;
+}
+
+.contact-banner {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 50px;
+}
+
+.contact-cta {
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 50px;
+}
+
+/*############ vvv REGISTER PAGE (register.html) vvv ###############*/
+main#main {
+    padding-left: 20px;
+    padding-right: 20px;
 }
 
 #form-message {
@@ -182,14 +424,7 @@ label {
     z-index: 1000;
 }
 
-#prev {
-    background-color: #FFD700;
-    color: #000;
-    padding: 10px 24px;
-    border-radius: 12px;
-    cursor: pointer;
-}
-
+#prev,
 #next {
     background-color: #FFD700;
     color: #000;
@@ -198,7 +433,8 @@ label {
     cursor: pointer;
 }
 
-#prev:hover, #next:hover {
+#prev:hover, 
+#next:hover {
     background: #ff7e28;
 }
 
@@ -206,6 +442,7 @@ label {
     margin-top: 20px;
 }
 
+/* ALL PAGES - FOOTER */
 .footer {
     background-color: #242424;
     color: #FFFFFF;
@@ -230,23 +467,6 @@ label {
     width: 90%;
 }
 
-/*----- WHY CHOOSE US SECTION -----*/
-.why-us {
-    text-align: center;
-}
-
-.benefits-list {
-    text-align: left;
-    list-style: none;
-    width: 220px;
-    margin-left: auto;
-    margin-right: auto;
-}
-
-.menu-toggle {
-    display: none;
-}
-
 /* MOBILE RESPONSIVE DESIGN */
 @media (max-width: 700px) {
   .menu-toggle { display: inline-block; background: #ff7e28; color: #000; font-weight: bold; padding: 12px 20px; font-size: 16px; border-radius: 8px; }
@@ -255,8 +475,16 @@ label {
   .nav-links { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 15px; }
   .footer { flex-direction: column; align-items: center; gap: 20px; padding: 20px; }
   header { display: flex; flex-direction: row; align-items: center; justify-content: space-between; flex-wrap: wrap; padding: 10px 15px; }
+  #slide-img { display: block; width: 100%; max-width: 100%; height: auto; }
+  .programme-detail { text-align: center; }
+  .programme-detail img { display: block; width: 100%; max-width: 100%; height: auto; margin-left: auto; margin-right: auto; }
+  .contact-banner img { display: block; width: 100%; max-width: 100%; height: auto; margin-left: auto; margin-right: auto; }
+  .contact-info { grid-template-columns: 1fr; width: 100%;}
+  main#main { padding-left: 20px; padding-right: 20px; }
+  #register-form .buttons { display: flex; flex-direction: column; gap: 12px; }
+  #register-form .buttons button { width: 100%; }
+  #register-form .help-link { width: 100%; }
+  .btn-join { display: block; width: fit-content; margin-left: auto; margin-right: auto; }
+  #spTimetable { padding-left: 20px; padding-right: 20px; }
+  #spMemberships { padding-left: 20px; padding-right: 20px; }
 }
-
-/*############ ^^^ HOME PAGE (index.html) ^^^ ###############*/
-/*############ vvv ABOUT US (AboutUs.html) vvv ###############*/
-

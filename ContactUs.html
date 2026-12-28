@@ -6,6 +6,7 @@
     <title>Contact Us - Hornbill Martial Arts Academy</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="icon" type="image/jpeg" href="images/images%20(1).jpg">
+    <script src="js/Main.js" defer></script>
 </head>
 <body>
 
@@ -15,7 +16,8 @@
             <img src="images/logoImage.png" alt="Hornbill Martial Arts Academy logo" width="40" height="40">
             <span>Hornbill Martial Arts Academy</span>
         </a>
-        <nav>
+        <button id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+        <nav id="main-nav" aria-label="Main menu">
             <ul class="nav-links">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="AboutUs.html">About Us</a></li>
@@ -35,11 +37,23 @@
 
         <!-- Contact Details -->
         <section class="contact-info">
+            <!-- Operating Hours -->
+             <div class="contact-item">
             <p>MON - SAT<br>8:00AM - 9:00PM</p>
             <p>SUNDAY = CLOSED</p>
+        </div>
+            <!-- Phone Contact -->
+             <div class="contact-item">
             <p><a href="tel:+60123456789">012-345-6789</a></p>
+            </div>
+            <!-- Email Contact -->
+             <div class="contact-item">
             <p><a href="mailto:HornbillArts@gmail.com">HornbillArts@gmail.com</a></p>
+            </div>
+            <!-- Location -->
+             <div class="contact-item">
             <p>Times Square, 98000 Miri, Sarawak</p>
+            </div>
         </section>
 
         <!-- Photo / Map Banner -->
