@@ -457,6 +457,12 @@ label {
     text-align: center;
 }
 
+.social-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
 .slider-box {
     background-color: #FFF8E7;
     border-radius: 15px;
