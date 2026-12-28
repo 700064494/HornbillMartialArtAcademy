@@ -1,4 +1,654 @@
-/*laying out the foundations*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Importing fonts */
+@font-face {
+    font-family: "bodySans";
+    src: url("css/NunitoSans-VariableFont_YTLC,opsz,wdth,wght.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Headings";
+    src: url("css/Inter_Extra_Bold_800.otf") format("opentype");
+}
+
+@font-face {
+    font-family: "SubHeading";
+    src: url("css/Lato-Medium.ttf") format("truetype");
+}
+
+body {
+    font-family: "bodySans", sans-serif;
+    background-color: #000000;
+    color: #ffffff;
+    line-height: 1.5;
+    padding-top: 70px; /* Matches fixed navbar height */
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffd700;
+    padding: 12px 32px;
+    flex-wrap: wrap;
+    gap: 12px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.logo {
+    font-family: "Headings", sans-serif;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: #000000;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #000000;
+    font-size: 0.9rem;
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-family: "bodySans", sans-serif;
+}
+
+.nav-links a:hover {
+    background-color: #a9a9a9;
+}
+
+.nav-links a.active {
+    background-color: #000000;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+/* Hero Section */
+.hero {
+    background-color: #000000;
+    text-align: center;
+    padding: 56px 20px;
+}
+
+.hero h1 {
+    font-family: "SubHeading", sans-serif;
+    font-size: 2.5rem;
+    margin-bottom: 12px;
+}
+
+.tagline {
+    font-family: "SubHeading", sans-serif;
+    font-size: 1.1rem;
+    margin-bottom: 24px;
+}
+
+.btn-join {
+    display: inline-block;
+    padding: 12px 32px;
+    border: 1.5px solid #fd0000;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+    background-color: transparent;
+    transition: background-color 0.2s, color 0.2s, transform 0.1s ease;
+    cursor: pointer;
+}
+
+.btn-join:hover {
+    background-color: #fd0000;
+    color: #ffffff;
+}
+
+.btn-join:active {
+    transform: scale(0.95);
+}
+
+/* Banner Photo */
+.banner {
+    max-width: 100%;
+    height: auto;
+    padding: 24px 32px;
+    background-color: #000000;
+}
+
+.banner img {
+    width: 100%;
+    max-width: 960px;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+    border: 1px solid #671919;
+}
+
+/* Our Programmes */
+.programmes {
+    padding: 40px 32px;
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+.programmes h2 {
+    font-size: 1.6rem;
+    margin-bottom: 20px;
+}
+
+.programme-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.programme-card {
+    text-align: center;
+}
+
+.programme-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border: 1px solid #671919;
+    margin-bottom: 8px;
+}
+
+.programme-card p {
+    font-weight: bold;
+}
+
+.btn-more {
+    display: block;
+    width: fit-content;
+    margin: 20px auto;
+    padding: 12px 32px;
+    border: 1.5px solid #fd0000;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+    background-color: transparent;
+    transition: background-color 0.2s, color 0.2s, transform 0.1s ease;
+    cursor: pointer;
+}
+
+.btn-more:hover {
+    background-color: #fd0000;
+    color: #ffffff;
+}
+
+.btn-more:active {
+    transform: scale(0.95);
+    box-shadow: 0 0 8px 2px #a9a9a9;
+}
+
+
+
+/* Why Choose Us */
+.why-us {
+    background-color: #000000;
+    padding: 40px 32px;
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+.why-us h2 {
+    text-align: center;
+    font-family: "SubHeading";
+    font-size: 1.6rem;
+    margin-bottom: 20px;
+}
+
+.benefits-list {
+    list-style: none;
+    max-width: 300px;
+    margin: 0 auto;
+    font-size: 1.05rem;
+}
+
+.benefits-list li {
+    margin-bottom: 8px;
+}
+
+
+
+
+
+
+
+
+
+
+/* About Us - Instructor Details Table */
+.about-section {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 36px 32px;
+    background-color: #000000;
+}
+
+.about-section h1 {
+    font-size: 2rem;
+    margin-bottom: 16px;
+    background-color: #000000;
+}
+
+.instructor-table {
+  width: 100%;
+  border: 1px solid #ffffff26;
+  border-radius: 4px;
+  border-collapse: separate;
+  border-spacing: 0;
+  overflow: hidden;
+  font-size: 1rem;
+  background-color: #1f1f1f;
+  color: #ffffff;
+}
+
+.instructor-table th {
+  background-color: #671919; /* muted dark red header */
+  color: #f5f5f5;
+  padding: 14px 16px;
+  border-bottom: 1px solid #dc505066;
+  border-right: 1px solid #ffffff1a;
+}
+
+.instructor-table td {
+  padding: 14px 16px;
+  border-bottom: 1px solid #ffffff14;
+  border-right: 1px solid #ffffff14;
+  text-align: center;
+  color: #d9d9d9;
+}
+
+/* Soft alternating rows */
+.instructor-table tbody tr:nth-child(even) {
+  background-color: #262626;
+}
+
+/* Subtle row highlight on hover */
+.instructor-table tbody tr:hover {
+  background-color: #a9a9a9;
+}
+
+/* Clean outer edges */
+.instructor-table th:last-child,
+.instructor-table td:last-child {
+  border-right: none;
+}
+
+.instructor-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+
+
+
+
+
+/* Programmes Page */
+.page-hero {
+    max-width: 960px;
+    margin: 0 auto;
+    background-color: #000000;
+    text-align: center;
+    padding: 48px 20px;
+}
+
+.page-hero h1 {
+    font-size: 2.3rem;
+    margin-bottom: 10px;
+}
+
+.page-hero p {
+    font-size: 1.05rem;
+}
+
+.programme-detail {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 32px;
+    background-color: #ffffff14;
+}
+
+.programme-detail.alt {
+    background-color: #ffffff1a;
+}
+
+.programme-detail img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+    border: 1px solid #671919;
+    margin-bottom: 16px;
+}
+
+.programme-detail h2 {
+    font-size: 1.6rem;
+    margin-bottom: 4px;
+}
+
+.programme-detail p {
+    font-size: 1rem;
+    margin-bottom: 16px;
+}
+
+.btn-wide {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 12px 20px;
+    border: 1.5px solid #fd0000;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 1.05rem;
+    font-weight: bold;
+    background-color: transparent;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.btn-wide:hover {
+    background-color: #ffffff26;
+    color: #ffffff;
+}
+
+
+
+
+
+
+/* Membership & Schedules Page */
+
+.membership-section {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 36px 32px;
+    background-color: #000000;
+}
+
+.membership-section h2 {
+    font-size: 1.8rem;
+    margin-bottom: 16px;
+}
+
+.membership-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.membership-row {
+    display: flex;
+    align-items: stretch;
+    background-color: #ffffff14;
+}
+
+.membership-row.alt {
+    background-color: #ffffff1a;
+}
+
+.membership-row img {
+    width: 240px;
+    min-height: 110px;
+    object-fit: cover;
+    border: 1px solid #671919;
+    flex-shrink: 0;
+}
+
+.membership-info {
+    padding: 16px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.membership-info h3 {
+    font-size: 1.2rem;
+    margin-bottom: 4px;
+}
+
+.membership-info p {
+    font-size: 1rem;
+}
+
+.membership-cta {
+    text-align: center;
+    margin-top: 28px;
+}
+
+.sp-choice {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 44px 32px;
+    text-align: center;
+    background-color: #ffffff1a;
+}
+
+.sp-choice.alt {
+    background-color: #ffffff14;
+}
+
+.sp-choice h2 {
+    font-size: 2rem;
+    margin-bottom: 8px;
+}
+
+.sp-choice p {
+    font-size: 1.05rem;
+    margin-bottom: 24px;
+}
+
+.btn-sp {
+    padding: 12px 36px;
+    border: 1.5px solid #671919;
+    border-radius: 8px;
+    background-color: transparent;
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.btn-sp:hover {
+    background-color: #ffffff26;
+    color: #ffffff;
+}
+
+.sp-panel {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 32px;
+    background-color: #000000;
+}
+
+.sp-panel h1,
+.sp-panel h2 {
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+.sp-subtitle {
+    text-align: center;
+    margin-bottom: 24px;
+    font-size: 1rem;
+}
+
+.sp-heading-gap {
+    margin-top: 36px;
+}
+
+.btn-back {
+    margin-bottom: 16px;
+    padding: 6px 14px;
+    border: 1px solid #671919;
+    border-radius: 6px;
+    background-color: transparent;
+    color: #ffffff;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-back:hover {
+    background-color: #2c2f36;
+    color: #ffffff;
+}
+
+.table-scroll {
+    overflow-x: auto;
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+}
+
+.data-table th {
+    background-color: #ffffff14;
+    text-align: left;
+    padding: 10px 12px;
+}
+
+.data-table td {
+    padding: 10px 12px;
+    vertical-align: top;
+}
+
+.data-table tbody tr:nth-child(odd) {
+    background-color: #ffffff1a;
+}
+
+.data-table tbody tr:nth-child(even) {
+    background-color: #ffffff26;
+}
+
+.timetable td:first-child {
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.pricing-table th:last-child,
+.pricing-table td:last-child {
+    text-align: right;
+    white-space: nowrap;
+    font-weight: bold;
+}
+
+
+
+
+
+/* Contact Us Page */
+.contact-info {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 32px;
+    background-color: #000000;
+    font-size: 1.05rem;
+    line-height: 1.8;
+}
+
+.contact-info p {
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+.contact-info a {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.contact-banner {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 20px 32px;
+    background-color: #000000;
+}
+
+.contact-banner img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    border: 1px solid #671919;
+    border-radius: 8px;
+}
+
+.contact-cta {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 24px 32px 36px;
+    background-color: #000000;
+}
+
+
+
+
+
+
+
+
+/* Footer */
+.footer {
+    background-color: #000000;
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 28px 32px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.footer-col h3 {
+    font-size: 0.95rem;
+    margin-bottom: 6px;
+}
+
+.footer-col p {
+    font-size: 0.85rem;
+}
+
+.footer-col.center {
+    text-align: center;
+}
+
+.social-links {
+    margin-top: 8px;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.social-links a {
+    text-decoration: none;
+    color: #2c2f36;
+    font-size: 0.8rem;
+    font-weight: bold;
+    border: 1px solid #2c2f36;
+    padding: 4px 8px;
+    border-radius: 4px;
+}/*laying out the foundations*/
 * { box-sizing: border-box;}
 
 /* -- vv importing the fonts vv -- */
