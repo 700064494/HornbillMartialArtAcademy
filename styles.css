@@ -33,18 +33,17 @@ body {
 
 
 /* top horizontal links header*/
-.navbar{
-    margin: auto; width: 100%;
+header {
+    background-color: #FFD700;
+    padding: 15px 30px;
+    width: 100%;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 15px 30px;
-    border: 1px solid #FFD700; border-radius: 0;;
-    background-color: #FFD700
 }
 
 .nav-links { text-align: right; display: flex; flex-direction: row; gap: 20px; justify-content: flex-end;
-            list-style: none; padding: 0px 0px 10px 0px; margin: 0;
+            list-style: none; padding: 0px 0px 0px 0px; margin: 0;
             
 }          /*list-style: none; removes the bullet points*/
 .nav-links li::before {     /*okay so doing list-style didnt work so we use li::before */
@@ -59,7 +58,7 @@ a:visited {
 }
 
 .active {               /*what do you want me to do with this dawg */
-    color: orange;
+    color: #ff7e28;
 }
 /*------ ^^^ TOP PANEL NAV LINKS ^^^------ */
 /*------ vvv HERO SECTION vvv ------ */
@@ -95,8 +94,87 @@ a:visited {
     padding: 10px 24px;
     border-radius: 12px;
 }
+
 .btn-join:hover {
     box-shadow:0 8px 16px 0 #f91b0b;
+}
+
+.buttons button {
+    background: #FFD700;
+    color: #000;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.buttons {
+    margin-bottom: 30px;
+}
+
+.buttons button:hover {
+    box-shadow: 0 8px 16px 0 #f91b0b;
+}
+
+#form-message {
+    white-space: pre-line;
+    color:#B00020;
+    background-color: #FDECEC;
+    border: 1px solid #B00020;
+    border-radius: 8px;
+    padding: 12px;
+    margin: 15px 0;
+}
+
+#form-message:empty {
+    display: none;
+}
+
+#register-form {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    width: 90%;
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 30px;
+}
+
+fieldset {
+    border: 1px solid #D6D6D6;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+legend {
+    font-family: h2h3font;
+    font-weight: bold;
+    font-size: 18px;
+    color: #B8860B;
+    padding: 0 8px;
+}
+
+label {
+    font-weight: bold;
+    margin-bottom: 6px;
+    font-size: 15px;
+}
+
+.skip-link {
+    position: absolute;
+    left: -999px;
+}
+
+.skip-link:focus {
+    position: absolute;
+    left: 10px;
+    top: 10px;
+    background: #FFD700;
+    z-index: 1000;
 }
 
 #prev {
@@ -133,8 +211,12 @@ a:visited {
     text-align: center;
 }
 
+.footer-col {
+    text-align: center;
+}
+
 .slider-box {
-    background-color: #A9A9A9;
+    background-color: #FFF8E7;
     border-radius: 15px;
     text-align: center;
     max-width: 700px;
@@ -154,4 +236,18 @@ a:visited {
     width: 220px;
     margin-left: auto;
     margin-right: auto;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+@media (max-width: 700px) {
+  .menu-toggle { display: inline-block; background: #ff7e28; color: #000; font-weight: bold; padding: 12px 20px; font-size: 16px; border-radius: 8px; }
+  #main-nav { display: none; width: 100%; }           /* hidden until JavaScript adds .open */
+  #main-nav.open { display: block; }
+  .nav-links { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 15px; }
+  .footer { flex-direction: column; align-items: center; gap: 20px; padding: 20px; }
+  header { display: flex; flex-direction: row; align-items: center; justify-content: space-between; flex-wrap: wrap; padding: 10px 15px; }
 }
