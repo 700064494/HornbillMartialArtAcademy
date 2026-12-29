@@ -634,6 +634,12 @@ main#main .btn-back {
     display: none;
 }
 
+#form-message.success {
+    color: #155724;
+    background-color: #D4EDDA;
+    border: 1px solid #28A745;
+}
+
 #register-form {
     background-color: #000000;
     padding: 25px;

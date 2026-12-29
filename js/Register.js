@@ -57,8 +57,10 @@ registerForm.addEventListener("submit", function (event) {
 
     const combinedError = errors.join("\n");
     if (errors.length > 0) {
+        message.classList.remove("success");
         message.textContent = combinedError;
     } else {
+        message.classList.add("success");
         message.textContent = "Registration successful!";
     }
 })
