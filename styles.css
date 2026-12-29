@@ -610,6 +610,10 @@ main#main {
     padding-right: 20px;
 }
 
+.main h1 {
+    text-align: center;
+}
+
 #form-message {
     white-space: pre-line;
     color:#B00020;
