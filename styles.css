@@ -76,7 +76,7 @@ body {
     font-size: 0.9rem;
     padding: 8px 12px;
     border-radius: 4px;
-    font-family: "bodySans", sans-serif;
+    font-family: "SubHeading", sans-serif;
 }
 
 .nav-links a:hover {
@@ -99,7 +99,7 @@ body {
 }
 
 .hero h1 {
-    font-family: "SubHeading", sans-serif;
+    font-family: "Headings", sans-serif;
     font-size: 2.5rem;
     margin-bottom: 12px;
 }
@@ -226,6 +226,7 @@ body {
 }
 
 .about-section h1 {
+    font-family: "Headings", sans-serif;
     font-size: 2rem;
     margin-bottom: 16px;
     background-color: #000000;
@@ -290,6 +291,7 @@ body {
 }
 
 .page-hero h1 {
+    font-family: "Headings", sans-serif;
     font-size: 2.3rem;
     margin-bottom: 10px;
 }
@@ -319,6 +321,7 @@ body {
 }
 
 .programme-detail h2 {
+    font-family: "SubHeading", sans-serif;
     font-size: 1.6rem;
     margin-bottom: 4px;
 }
@@ -357,6 +360,7 @@ body {
 }
 
 .membership-section h2 {
+    font-family: "SubHeading", sans-serif;
     font-size: 1.8rem;
     margin-bottom: 16px;
 }
@@ -391,6 +395,7 @@ body {
     justify-content: center;
 }
 .membership-info h3 {
+    font-family: "SubHeading", sans-serif;
     font-size: 1.2rem;
     margin-bottom: 4px;
 }
@@ -417,6 +422,7 @@ body {
 }
 
 .sp-choice h2 {
+    font-family: "SubHeading", sans-serif;
     font-size: 2rem;
     margin-bottom: 8px;
 }
@@ -450,8 +456,14 @@ body {
     background-color: #000000;
 }
 
-.sp-panel h1,
+.sp-panel h1 {
+    font-family: "Headings", sans-serif;
+    text-align: center;
+    margin-bottom: 8px;
+}
+
 .sp-panel h2 {
+    font-family: "SubHeading", sans-serif;
     text-align: center;
     margin-bottom: 8px;
 }
@@ -690,6 +702,7 @@ label {
 }
 
 .footer-col h3 {
+    font-family: "SubHeading", sans-serif;
     font-size: 0.95rem;
     margin-bottom: 6px;
 }
