@@ -25,7 +25,7 @@
 
             <div id="form-message" aria-live="polite"></div>
 
-            <button type="button" class="btn-back" onclick="showView('spOverview')">&larr; Back</button>
+            <button type="button" class="btn-back" onclick="window.location.href='contact.html'">&larr; Back</button>
 
             <form id="register-form" action="#" method="post" novalidate>
                 
@@ -153,17 +153,6 @@
             <p>Times Square,<br>98000 Miri,<br>Sarawak</p>
         </div>
     </footer>
-
-         <script>
-function showView(viewId) {
-    const overview = document.getElementById('spOverview');
-    const target = document.getElementById(viewId);
-
-    if (overview) overview.hidden = true;
-    if (target) target.hidden = false;
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-}
-</script>
 
         
     </body>
