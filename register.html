@@ -154,5 +154,13 @@
         </div>
     </footer>
 
+         <script>
+    function showView(viewId) {
+        document.getElementById('spOverview').hidden = true;
+        document.getElementById(viewId).hidden = false;
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+</script>
+        
     </body>
 </html>
