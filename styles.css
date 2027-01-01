@@ -620,6 +620,7 @@ html {
 }
 
 /*############ vvv REGISTER PAGE (register.html) vvv ###############*/
+/*############ vvv REGISTER PAGE (register.html) vvv ###############*/
 main#main {
     padding-left: 20px;
     padding-right: 20px;
@@ -629,15 +630,19 @@ main#main h1,
 main#main p.lead {
     text-align: center;
 }
+
+main#main p.lead {
+    font-size: 17px;
+}
+
 main#main .btn-back {
     display: block;
     margin: 0 auto 20px;
 }
 
-
 #form-message {
     white-space: pre-line;
-    color:#B00020;
+    color: #B00020;
     background-color: #FDECEC;
     border: 1px solid #B00020;
     border-radius: 8px;
@@ -677,7 +682,7 @@ fieldset {
 legend {
     font-family: "SubHeading", sans-serif;
     font-weight: bold;
-    font-size: 18px;
+    font-size: 20px;
     color: #B8860B;
     padding: 0 8px;
 }
@@ -685,7 +690,20 @@ legend {
 label {
     font-weight: bold;
     margin-bottom: 6px;
-    font-size: 15px;
+    font-size: 16px;
+}
+
+#register-form input,
+#register-form select,
+#register-form button {
+    font-size: 16px;
+    padding: 8px 10px;
+}
+
+/* keeping the box inputs from getting boxy-likey padding */
+#register-form input[type="radio"],
+#register-form input[type="checkbox"] {
+    padding: 0;
 }
 
 .skip-link {
@@ -710,7 +728,7 @@ label {
     cursor: pointer;
 }
 
-#prev:hover, 
+#prev:hover,
 #next:hover {
     color: #FFFFFF;
     background: #671919;
