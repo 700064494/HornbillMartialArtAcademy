@@ -852,6 +852,16 @@ label {
     margin-bottom: 4px;
 }
 
+main#main {
+    display: block;
+    text-align: center;
+}
+
+main#main #register-form {
+    text-align: left;
+}
+
+
 /* MOBILE RESPONSIVE DESIGN */
 @media (max-width: 700px) {
   .menu-toggle { display: inline-block; background: #ff7e28; color: #000; font-weight: bold; padding: 12px 20px; font-size: 16px; border-radius: 8px; }
