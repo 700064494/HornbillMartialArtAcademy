@@ -331,19 +331,25 @@ body {
     margin-bottom: 16px;
 }
 
-.btn-wide {
-    display: block;
-    width: 100%;
-    text-align: center;
-    padding: 12px 20px;
-    border: 1.5px solid #671919;
-    border-radius: 8px;
-    text-decoration: none;
-    color: #ffffff;
-    font-size: 1.05rem;
-    font-weight: bold;
-    background-color: transparent;
-    transition: background-color 0.2s, color 0.2s;
+@media (min-width: 768px) {
+    .btn-wide {
+        display: block; /* or inline-block if you don't want it on its own line */
+        width: fit-content;
+        min-width: 180px;
+        max-width: 260px;
+        margin: 0 auto; /* centers it under the subtitle; remove if left-aligned */
+        text-align: center;
+        padding: 12px 20px;
+        border: 1.5px solid #fd0000;
+        border-radius: 8px;
+        text-decoration: none;
+        color: #ffffff;
+        font-size: 1.05rem;
+        font-weight: bold;
+        background-color: transparent;
+        transition: background-color 0.2s, color 0.2s;
+        cursor: pointer;
+    }
 }
 
 .btn-wide:hover {
