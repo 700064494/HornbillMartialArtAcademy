@@ -46,13 +46,19 @@
                     <br>
 
                     <div class="field">
-                         Gender:<br>
-                        <input type="radio" id="male" name="gender" value="male" >
-                        <label for="male">Male</label>
-                        <input type="radio" id="female" name="gender" value="female">
-                        <label for="female">Female</label><br>
-                    </div>
-                    <br>
+        <span class="gender">Gender *</span>
+            <div class="gender-group">
+                <label class="radio-option" for="male">
+                <input type="radio" id="male" name="gender" value="male" required>
+                <span>Male</span>
+                </label>
+            <label class="radio-option" for="female">
+                <input type="radio" id="female" name="gender" value="female">
+                <span>Female</span>
+            </label>
+        </div>
+    </div>
+            <br>
 
                     <div class="field">
                         <label for="email">Email Address*</label><br>
