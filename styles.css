@@ -648,8 +648,6 @@ html {
 }
 
 /*############ vvv REGISTER PAGE (register.html) vvv ###############*/
-/*############ vvv REGISTER PAGE (register.html) vvv ###############*/
-main#main {
     padding-left: 20px;
     padding-right: 20px;
 }
@@ -688,12 +686,7 @@ main#main .btn-back {
     border: 1px solid #28A745;
 }
 
-#register-form .field-note {
-    display: block;
-    margin-top: 6px;
-    font-size: 13px;
-    color: #cccccc;
-    line-height: 1.4;
+#register-form {
     background-color: #000000;
     padding: 25px;
     border-radius: 12px;
@@ -704,6 +697,15 @@ main#main .btn-back {
     margin-right: auto;
     margin-bottom: 30px;
 }
+
+#register-form .field-note {
+    display: block;
+    margin-top: 6px;
+    font-size: 13px;
+    color: #cccccc;
+    line-height: 1.4;
+}
+
 
 fieldset {
     border: 1px solid #D6D6D6;
