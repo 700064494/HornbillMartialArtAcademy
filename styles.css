@@ -361,9 +361,10 @@ html {
     scroll-behavior: smooth;
 }
 
-#schedule {
+#spTimetable, #spMemberships {
     scroll-margin-top: 80px; /* match your .navbar height + a little breathing room */
 }
+
 
 /*############ vvv MEMBERSHIP & SCHEDULE (Membership&Schedule.html) vvv ###############*/
 .membership-section {
