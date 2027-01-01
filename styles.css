@@ -648,6 +648,9 @@ html {
 }
 
 /*############ vvv REGISTER PAGE (register.html) vvv ###############*/
+main#main {
+    display: block;
+    text-align: center;
     padding-left: 20px;
     padding-right: 20px;
 }
@@ -655,6 +658,8 @@ html {
 main#main h1,
 main#main p.lead {
     text-align: center;
+    margin-left: auto;
+    margin-right: auto;
 }
 
 main#main p.lead {
@@ -664,6 +669,10 @@ main#main p.lead {
 main#main .btn-back {
     display: block;
     margin: 0 auto 20px;
+}
+
+main#main #register-form {
+    text-align: left;
 }
 
 #form-message {
@@ -698,15 +707,6 @@ main#main .btn-back {
     margin-bottom: 30px;
 }
 
-#register-form .field-note {
-    display: block;
-    margin-top: 6px;
-    font-size: 13px;
-    color: #cccccc;
-    line-height: 1.4;
-}
-
-
 fieldset {
     border: 1px solid #D6D6D6;
     border-radius: 10px;
@@ -722,10 +722,47 @@ legend {
     padding: 0 8px;
 }
 
-label {
+label,
+.gender,
+.field-label {
     font-weight: bold;
     margin-bottom: 6px;
     font-size: 16px;
+}
+
+.gender,
+.field-label {
+    display: block;
+}
+
+.gender-group {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.radio-option {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 0;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.radio-option input[type="radio"] {
+    margin: 0;
+    padding: 0;
+    width: auto;
+}
+
+#register-form .field-note {
+    display: block;
+    margin-top: 6px;
+    font-size: 13px;
+    color: #cccccc;
+    line-height: 1.4;
 }
 
 #register-form input,
@@ -850,15 +887,6 @@ label {
     text-align: center;
     font-size: 1rem;
     margin-bottom: 4px;
-}
-
-main#main {
-    display: block;
-    text-align: center;
-}
-
-main#main #register-form {
-    text-align: left;
 }
 
 
