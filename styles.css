@@ -361,7 +361,7 @@ html {
     scroll-behavior: smooth;
 }
 
-#spTimetable, #spMemberships {
+#timetable, #membership {
     scroll-margin-top: 80px; /* match your .navbar height + a little breathing room */
 }
 
