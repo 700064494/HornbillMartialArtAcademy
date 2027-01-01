@@ -688,7 +688,12 @@ main#main .btn-back {
     border: 1px solid #28A745;
 }
 
-#register-form {
+#register-form .field-note {
+    display: block;
+    margin-top: 6px;
+    font-size: 13px;
+    color: #cccccc;
+    line-height: 1.4;
     background-color: #000000;
     padding: 25px;
     border-radius: 12px;
