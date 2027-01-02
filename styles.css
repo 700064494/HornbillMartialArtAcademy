@@ -365,7 +365,7 @@ body {
     width: fit-content;
     min-width: 180px;
     max-width: 260px;
-    margin: 0 auto;
+    margin: 0 auto;/*centers it under the subtitle I THINK, remove is left-aligned */
     text-align: center;
     padding: 12px 20px;
     border: 1.5px solid #fd0000;
