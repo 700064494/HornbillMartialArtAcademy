@@ -918,4 +918,8 @@ label,
   .btn-join { display: block; width: fit-content; margin-left: auto; margin-right: auto; }
   #spTimetable { padding-left: 20px; padding-right: 20px; }
   #spMemberships { padding-left: 20px; padding-right: 20px; }
+    .membership-section { padding: 24px 16px; }
+  .membership-row { flex-direction: column; }
+  .membership-row img { width: 100%; height: 200px; }
+  .membership-info { text-align: center; }
 }
