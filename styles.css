@@ -865,6 +865,7 @@ label,
 
 .footer-col p {
     font-size: 0.85rem;
+    text-align: center;
 }
 
 .footer-col.center {
