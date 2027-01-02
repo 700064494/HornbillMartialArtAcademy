@@ -359,26 +359,26 @@ body {
     }
 }
 
-@media (min-width: 768px) {
-    .btn-wide {
-        display: block; /* or inline-block if you don't want it on its own line */
-        width: fit-content;
-        min-width: 180px;
-        max-width: 260px;
-        margin: 0 auto; /* centers it under the subtitle; remove if left-aligned */
-        text-align: center;
-        padding: 12px 20px;
-        border: 1.5px solid #fd0000;
-        border-radius: 8px;
-        text-decoration: none;
-        color: #ffffff;
-        font-size: 1.05rem;
-        font-weight: bold;
-        background-color: transparent;
-        transition: background-color 0.2s, color 0.2s;
-        cursor: pointer;
-    }
+
+   .btn-wide {
+    display: block;
+    width: fit-content;
+    min-width: 180px;
+    max-width: 260px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 12px 20px;
+    border: 1.5px solid #fd0000;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 1.05rem;
+    font-weight: bold;
+    background-color: transparent;
+    transition: background-color 0.2s, color 0.2s;
+    cursor: pointer;
 }
+
 
 .btn-wide:hover {
     background-color: #ffffff26;
@@ -898,6 +898,8 @@ label,
 
 /* MOBILE RESPONSIVE DESIGN */
 @media (max-width: 700px) {
+    body { padding-top: 110px; }
+    .logo { font-size: 0.95rem; }
   .menu-toggle { display: inline-block; background: #ff7e28; color: #000; font-weight: bold; padding: 12px 20px; font-size: 16px; border-radius: 8px; }
   #main-nav { display: none; width: 100%; }           /* hidden until JavaScript adds .open */
   #main-nav.open { display: block; }
